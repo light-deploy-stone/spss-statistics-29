@@ -69,3 +69,4 @@ Use File > Open > Data, set the file type to Excel, and tick Read variable names
 SPSS and IBM SPSS Statistics are trademarks of IBM Corporation. This page is an independent informational reference and is not affiliated with or endorsed by IBM. Feature availability may differ by edition and license.
 
 <!-- m:21d4587e3e -->
+
